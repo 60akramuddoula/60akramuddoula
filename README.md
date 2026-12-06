@@ -1,4 +1,4 @@
-# Md. Akramuddoula
+# Md Akramuddoula
 
 I study how to protect private information in LLM agents, evaluate language model safety, and establish robustness guarantees for graph neural networks.
 
