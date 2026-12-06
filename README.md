@@ -12,7 +12,7 @@ I study how to protect private information in LLM agents, evaluate language mode
 <a href="https://www.codingninjas.com/studio/profile/9aec6d49-5802-4b5c-a10f-f0dc46a429be="_blank">
 <img src="https://img.shields.io/badge/Coding%20Ninjas-Profile-brightgreen?style=flat&logo=codingninjas" alt="Coding Ninjas Profile" />
 </a>
-<a href="https://linkedin.com/in/md-akramuddoula-bappi-359138293" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="md-akramuddoula-bappi-359138293" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/md-akramuddoula-359138293/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Md Akramuddoula on LinkedIn" height="30" width="40" /></a>
 <a href="https://www.hackerrank.com/@akramuddoula60" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="@akramuddoula60" height="30" width="40" /></a>
 
 
@@ -58,7 +58,7 @@ I study how to protect private information in LLM agents, evaluate language mode
   <a href="akramuddoula.ece.kuet@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
   </a>
-  <a href="https://www.linkedin.com/in/md-akramuddoula-bappi-359138293/" target="_blank">
+  <a href="https://www.linkedin.com/in/md-akramuddoula-359138293/" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
   </a>
 </div>
